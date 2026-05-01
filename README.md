@@ -163,7 +163,7 @@ After onboarding, almost nothing is required:
 
 ## Background
 
-Built on the Claude Code skill and context framework. Inspired by Nate Herk's ["Turn Claude Code Into Your Executive Assistant"](https://www.youtube.com/watch?v=mi4hcipESKQ) tutorial, extended into a full Chief of Staff operating model with proactive behaviors, a stakeholder-aware context system, and structured templates for the recurring work of managing a business or fund.
+Built on the Claude Code skill and context framework. Extends the native Claude Code project and context system into a full Chief of Staff operating model with proactive behaviors, a stakeholder-aware context system, and structured templates for the recurring work of managing a business or fund.
 
 Designed for operators, investors, and knowledge workers who want Claude to function as a strategic thought partner — not just a smart text editor.
 
