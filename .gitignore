@@ -1,0 +1,16 @@
+# Personal context — stays on your machine, never committed
+context/
+
+# Local overrides
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Node (if you add any scripts)
+node_modules/
